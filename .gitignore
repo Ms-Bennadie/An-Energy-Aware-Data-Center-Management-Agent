@@ -1,0 +1,11 @@
+_pycache_/
+*.pyc
+.env
+.venv/
+
+#New files added
+.lock
+CACHEDIR.TAG
+pyvenv.cfg
+
+
