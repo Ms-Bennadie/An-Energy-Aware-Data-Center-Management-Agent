@@ -36,7 +36,7 @@ class DataCentreEnv:
         fans = self.state[:, 2]
         
         # Vectorized math
-        heat_gain = loads * 0.1
+        heat_gain = loads * 0.25
         cooling = fans * 0.15
         new_temps = temps + heat_gain - cooling
         
