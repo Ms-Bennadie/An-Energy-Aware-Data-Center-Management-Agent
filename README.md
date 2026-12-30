@@ -1,4 +1,4 @@
-# Project Topic: An Energy-Aware Data-Centre Management Agent
+# Project Topic: An Energy-Aware Data-Center Management Agent
 
 Course: SCSC 471 - Artificial Intelligence and Neural Networks
 Group Number: 3
