@@ -48,10 +48,9 @@ This project was completed collaboratively by a two-person team.
 *   requirements.txt: List of Python dependencies required to run the project.
 
 ## How to Run the Project
-1.  Clone the repository:
+1.  Clone the repository : https://github.com/YourUsername/An-Energy-Aware-Data-Centre-Mangement-Agent.git
    
-    git clone [Insert your GitHub Repo URL here]
-    cd [Repository Name]
+    cd : An-Energy-Aware-Data-Centre-Management-Agent
     
 2.  Set up a virtual environment (Recommended):
    
